@@ -1,5 +1,11 @@
 # Swiggy Instamart | Sales Analytics Dashboard
 
+## Dashboard Preview
+
+![Swiggy Instamart Power BI Dashboard](03_Dashboard_Preview/Dashboard_Preview.webp)
+
+[Watch the dashboard demonstration](04_Dashboard_Demo/Dashboard_Demo.mp4)
+
 ## Project Overview
 An interactive Power BI portfolio project exploring grocery sales, order volume, customer ratings, product categories and store performance.
 
@@ -33,8 +39,22 @@ How can a retail business identify its strongest markets, product categories and
 - Supermarket Type 1 contributes approximately 65.54% of total sales.
 - Average ratings across store sizes range from 3.90 to 3.93.
 
-## Dashboard Preview and Project Files
-The dashboard screenshot, Excel dataset, Power BI report (.pbix) and demonstration video are planned for upload.
+## Project Files
+
+| No. | File | Purpose |
+|---|---|---|
+| 01 | [Excel dataset](01_Dataset/Swiggy_Instamart_Data.xlsx) | Source data |
+| 02 | [Power BI dashboard](02_PowerBI_Dashboard/Swiggy_Instamart.pbix) | Interactive report source |
+| 03 | [Dashboard preview](03_Dashboard_Preview/Dashboard_Preview.webp) | Screenshot |
+| 04 | [Dashboard demonstration](04_Dashboard_Demo/Dashboard_Demo.mp4) | Video walkthrough |
+
+## How to Explore the Project
+1. View the dashboard preview or demonstration video.
+2. Download the Excel dataset and PBIX report.
+3. Open the PBIX in Power BI Desktop. If refreshing requires a local source path, update the Excel connection in Power Query.
+4. Explore the filters and KPI selections.
+
+GitHub hosts the project files; it does not execute the interactive Power BI report.
 
 ## Learning Outcomes
 Interactive dashboard design, KPI reporting, business performance analysis and communicating insights through visual storytelling.
